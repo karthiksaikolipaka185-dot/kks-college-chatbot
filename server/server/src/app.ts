@@ -23,6 +23,7 @@ app.use(
       "http://localhost:5173",
       "http://localhost:3000",
       "https://kks-chatbot-frontend.vercel.app",
+      /^https:\/\/kks-chatbot-frontend-[a-z0-9-]+\.vercel\.app$/,
       ...(process.env.CLIENT_URL ? [process.env.CLIENT_URL] : []),
     ],
     credentials: true,
